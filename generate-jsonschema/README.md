@@ -226,9 +226,9 @@ This action is designed to work with:
 
 ## Documentation
 
-- [Synapse Schema Operations Tutorial](https://python-docs.synapse.org/en/latest/tutorials/python/schema_operations/)
-- [Synapse Curator Extension API Reference](https://python-docs.synapse.org/en/stable/reference/experimental/extensions/curator/)
-- [Synapse Curator Extension Guide](https://python-docs.synapse.org/en/stable/guides/curator/)
+- [Synapse Schema Operations Tutorial](https://python-docs.synapse.org/en/stable/guides/extensions/curator/schema_operations/)
+- [Synapse Curator Extension API Reference](https://python-docs.synapse.org/en/stable/reference/extensions/curator/)
+- [Synapse Curator Extension Guide](https://python-docs.synapse.org/en/stable/guides/extensions/curator/metadata_curation/)
 
 ## Contributing
 
